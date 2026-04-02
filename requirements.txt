@@ -1,0 +1,26 @@
+# Smart AI Parking - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core CV
+ultralytics>=8.2.0          # YOLOv8/v11
+supervision>=0.21.0         # ByteTrack wrapper + annotation utils
+easyocr>=1.7.1              # License plate OCR
+opencv-python>=4.9.0        # Video capture & frame processing
+numpy>=1.26.0
+pytesseract>=0.3.10        # Tesseract OCR wrapper
+
+# Backend API
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.20.0
+
+# Utilities
+shapely>=2.0.0              # Polygon-in-polygon slot detection
+Pillow>=10.3.0
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
